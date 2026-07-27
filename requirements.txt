@@ -1,0 +1,26 @@
+# Orchestration Framework
+langchain
+langchain-community
+langchain-core
+
+# LLM Provider Integrations (Choose your preferred providers)
+langchain-openai        # For OpenAI models (GPT-4, etc.)
+langchain-google-genai  # For Gemini models
+huggingface-hub         # For open-source models
+
+# Vector Database (Local, easy to set up)
+chromadb
+faiss-cpu               # Alternative lightweight vector store
+
+# Embeddings & Tokenization
+sentence-transformers   # For local embedding models
+tiktoken                # OpenAI's tokenizer
+
+# Document Loaders & Parsing
+pypdf                   # For reading PDF files
+beautifulsoup4          # For web scraping/parsing HTML
+unstructured            # For handling various raw document types
+
+# Utilities
+python-dotenv           # For managing API keys securely
+streamlit               # For building a quick web UI
